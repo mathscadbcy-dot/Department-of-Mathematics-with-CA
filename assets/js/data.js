@@ -18,23 +18,28 @@ const FACULTY=[
 ];
 /* Dates marked "See report" are not in the brief: fill them from the Mid-Term Review. */
 const EVENTS=[
-{title:"Association Inaugural",cat:"Association",date:"See report"},
-{title:"Introduction to NPTEL Registration",cat:"Workshop",date:"See report"},
-{title:"Stress to Strength Workshop",cat:"Workshop",date:"See report"},
+{title:"Association Inaugural",cat:"Association",date:"See report",img:"assets/images/gallery/075.jpg"},
+{title:"Introduction to NPTEL Registration",cat:"Workshop",date:"See report",img:"assets/images/gallery/155.jpg"},
+{title:"Stress to Strength Workshop",cat:"Workshop",date:"See report",img:"assets/images/gallery/156.jpg"},
 {title:"Freshers' Day",cat:"Student Life",date:"See report",img:"assets/images/gallery/003.jpg"},
-{title:"Getting Started with LaTeX",cat:"Workshop",date:"See report"},
-{title:"Beyond the Degree: Exploring Higher Studies",cat:"Career",date:"See report"},
-{title:"Future Pathways in Mathematics",cat:"Career",date:"See report"},
-{title:"Number to Nation Building",cat:"Association",date:"See report"},
-{title:"Mathematical Intelligence & Data Science",cat:"Hackathon",date:"11 September 2026",note:"16 students participated. Participating institution recorded: Gonzaga College of Arts & Science for Women."},
-{title:"Industry Visit: Kaynes Technology India Ltd., Mysore",cat:"Industry Visit",date:"18 September 2026",note:"One day. Resource person: Mr. Manoj Kumar. 35 students participated."}
+{title:"Getting Started with LaTeX",cat:"Workshop",date:"See report",img:"assets/images/gallery/159.jpg"},
+{title:"Beyond the Degree: Exploring Higher Studies",cat:"Career",date:"See report",img:"assets/images/gallery/141.jpg"},
+{title:"Future Pathways in Mathematics",cat:"Career",date:"See report",img:"assets/images/gallery/142.jpg"},
+{title:"Number to Nation Building",cat:"Association",date:"See report",img:"assets/images/gallery/148.jpg"},
+{title:"Mathematical Intelligence & Data Science",cat:"Hackathon",date:"11 September 2026",note:"16 students participated. Participating institution recorded: Gonzaga College of Arts & Science for Women.",img:"assets/images/topics/hackathon.svg"},
+{title:"Industry Visit: Kaynes Technology India Ltd., Mysore",cat:"Industry Visit",date:"18 September 2026",note:"One day. Resource person: Mr. Manoj Kumar. 35 students participated.",img:"assets/images/topics/industry-visit.jpg"}
 ];
 const CLUBS={
 "Ayush Club":["Green Living / Herbal Living","Wellness in Every Plant","Herbal Awareness Fair","Kabasura Kudineer awareness","Garden of Good Health","Nature Basket","Herb Nest","Herbal Garden Establishment","Yoga Day"],
 "Miyawaki":["Awareness Program on Nature Conservation Day"],
 "Blue Cross":["Awareness on Snake Bite: Do's and Don'ts","Clean Hills Drive"],
 "NSS":["Digital Poster Making Competition","Speech Competition","Research Paper Presentation","Astro Game","Cultural participation","Community activities"]};
-const PROJECTS=[1,2,3,4].map((n,i)=>({title:"Project title (placeholder "+n+")",cat:["Web Development","Data Analysis","Mathematics","AI & Technology"][i],team:"Student team: to be added",tech:"Technologies: to be added",desc:"Add a short description when project details are provided.",link:null}));
+const PROJECTS=[
+{title:"Department Portal & Web Showcase",cat:"Web Development",team:"Student team: to be added",tech:"HTML5, CSS3, Bootstrap, JavaScript",desc:"Responsive web application design and interactive academic portal concepts.",img:"assets/images/topics/proj-web.svg",link:null},
+{title:"Statistical & Campus Data Analysis",cat:"Data Analysis",team:"Student team: to be added",tech:"Python, Excel, Data Visualization",desc:"Exploratory data analysis, trend modeling, and visual reporting.",img:"assets/images/topics/proj-data.jpg",link:null},
+{title:"Applied Mathematical Modeling",cat:"Mathematics",team:"Student team: to be added",tech:"GeoGebra, Desmos, LaTeX",desc:"Computational geometry, optimization problems, and graph theory models.",img:"assets/images/topics/proj-math.svg",link:null},
+{title:"Mathematical Intelligence & AI Systems",cat:"AI & Technology",team:"Student team: to be added",tech:"Python, Machine Learning, Neural Networks",desc:"Pattern recognition and algorithmic problem solving with AI.",img:"assets/images/topics/proj-ai.jpg",link:null}
+];
 const NOTICES=[
 {title:"Sample notice: Academic announcement",cat:"Academic",date:"Placeholder",desc:"Replace with a real notice.",file:null},
 {title:"Sample notice: Workshop",cat:"Workshops",date:"Placeholder",desc:"Replace with a real notice.",file:null},

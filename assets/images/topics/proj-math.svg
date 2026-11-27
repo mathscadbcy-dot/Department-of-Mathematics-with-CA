@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Mathematics Project Showcase">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A0E1A"/>
+      <stop offset="100%" stop-color="#2D0910"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8C97A"/>
+      <stop offset="100%" stop-color="#C8963E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g stroke="#C8963E" stroke-opacity="0.18" fill="none">
+    <circle cx="400" cy="300" r="220"/>
+    <circle cx="400" cy="300" r="150"/>
+    <circle cx="400" cy="300" r="85"/>
+    <line x1="120" y1="300" x2="680" y2="300"/>
+    <line x1="400" y1="50" x2="400" y2="550"/>
+  </g>
+  <path d="M 160 300 C 160 150, 360 150, 400 300 C 440 450, 640 450, 640 300 C 640 150, 440 150, 400 300 C 360 450, 160 450, 160 300 Z" fill="none" stroke="url(#gold)" stroke-width="18" stroke-opacity="0.9"/>
+  <path d="M 160 300 C 160 150, 360 150, 400 300 C 440 450, 640 450, 640 300" fill="none" stroke="#FFF9F0" stroke-width="3" stroke-opacity="0.65"/>
+  <g fill="#E8C97A" stroke="#4A0E1A" stroke-width="3">
+    <circle cx="240" cy="188" r="10"/>
+    <circle cx="560" cy="412" r="10"/>
+    <circle cx="400" cy="300" r="14" fill="#FFF9F0"/>
+    <circle cx="240" cy="412" r="10"/>
+    <circle cx="560" cy="188" r="10"/>
+  </g>
+</svg>
