@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Mathematical Intelligence and Data Science Hackathon">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#4A0E1A"/>
-      <stop offset="100%" stop-color="#22070D"/>
+      <stop offset="0%" stop-color="#163A6B"/>
+      <stop offset="100%" stop-color="#081324"/>
     </linearGradient>
     <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#E8C97A"/>
@@ -10,7 +10,7 @@
     </linearGradient>
     <radialGradient id="glow" cx="50%" cy="48%" r="48%">
       <stop offset="0%" stop-color="#C8963E" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#4A0E1A" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0B1F3A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="800" height="600" fill="url(#bg)"/>
@@ -30,21 +30,21 @@
     <line x1="500" y1="220" x2="590" y2="350"/>
     <line x1="360" y1="150" x2="320" y2="310"/>
   </g>
-  <g fill="#E8C97A" stroke="#4A0E1A" stroke-width="4">
+  <g fill="#E8C97A" stroke="#0B1F3A" stroke-width="4">
     <circle cx="210" cy="210" r="14"/>
     <circle cx="360" cy="150" r="18"/>
     <circle cx="320" cy="310" r="14"/>
-    <circle cx="500" cy="220" r="22" fill="#FFF9F0"/>
+    <circle cx="500" cy="220" r="22" fill="#F7FAFF"/>
     <circle cx="620" cy="140" r="13"/>
     <circle cx="590" cy="350" r="15"/>
   </g>
   <g transform="translate(260 385)">
-    <rect x="0" y="0" width="280" height="145" rx="14" fill="#2D1810" stroke="url(#gold)" stroke-width="2.5"/>
-    <rect x="18" y="18" width="244" height="108" rx="8" fill="#1A0F14"/>
+    <rect x="0" y="0" width="280" height="145" rx="14" fill="#10233E" stroke="url(#gold)" stroke-width="2.5"/>
+    <rect x="18" y="18" width="244" height="108" rx="8" fill="#081324"/>
     <rect x="34" y="36" width="90" height="10" rx="5" fill="#E8C97A"/>
     <rect x="34" y="58" width="150" height="8" rx="4" fill="#C8963E" fill-opacity="0.65"/>
     <rect x="34" y="76" width="120" height="8" rx="4" fill="#C8963E" fill-opacity="0.45"/>
-    <rect x="34" y="94" width="175" height="8" rx="4" fill="#FFF9F0" fill-opacity="0.45"/>
+    <rect x="34" y="94" width="175" height="8" rx="4" fill="#F7FAFF" fill-opacity="0.45"/>
     <path d="M-24 148 H304 L286 164 H-6 Z" fill="url(#gold)"/>
   </g>
 </svg>
